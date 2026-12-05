@@ -20,13 +20,6 @@ comments: false
 </p>
 
 <p class="text-center">
-<a href="{{ site.baseurl }}/opinions" class="apply-cta" style="background: #0082BA; box-shadow: 0 4px 14px rgba(0, 130, 186, .35);">
-<i class="fas fa-pen-nib"></i>
-<span>მოსაზრებები</span>
-</a>
-</p>
-
-<p class="text-center">
 <span class="apply-cta apply-cta-closed">
 <i class="fas fa-lock"></i>
 <span>2026 შემოდგომის ნაკადზე მიღება დასრულებულია</span>
@@ -119,13 +112,6 @@ comments: false
 <a href="{{ site.baseurl }}/idea-lab-participants" class="apply-cta">
 <i class="fas fa-users"></i>
 <span>გაიცანი მონაწილეები</span>
-</a>
-</p>
-
-<p class="text-center">
-<a href="{{ site.baseurl }}/opinions" class="apply-cta" style="background: #0082BA; box-shadow: 0 4px 14px rgba(0, 130, 186, .35);">
-<i class="fas fa-pen-nib"></i>
-<span>მოსაზრებები</span>
 </a>
 </p>
 
