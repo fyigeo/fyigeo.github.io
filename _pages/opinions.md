@@ -1,7 +1,7 @@
 ---
 layout: page
 title: მოსაზრებები
-permalink: /opinions
+permalink: /opinions/
 comments: false
 ---
 
