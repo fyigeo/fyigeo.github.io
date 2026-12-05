@@ -28,7 +28,7 @@ comments: false
 
 
 <div class="row">
-<div class="col-md-6">
+<div class="col-md-4 mb-4">
 
 <a class="idea-lab-card" href="{{ site.baseurl }}/idea-lab">
     <img class="img-fluid" src="{{ site.baseurl }}/assets/images/ideas-lab.png" alt="იდეების ლაბორატორია">
@@ -39,12 +39,23 @@ comments: false
 </a>
 
 </div>
-<div class="col-md-6">
+<div class="col-md-4 mb-4">
 
 <a class="idea-lab-card" href="{{ site.baseurl }}/idea-lab-participants">
     <img class="img-fluid" src="{{ site.baseurl }}/assets/images/idea-lab-participants/ideaslab-fall2026-participants.jpg" alt="მონაწილეები">
     <div class="idea-lab-card-footer">
         <span class="idea-lab-card-title">გაიცანი მონაწილეები</span>
+        <span class="idea-lab-card-arrow">&#8594;</span>
+    </div>
+</a>
+
+</div>
+<div class="col-md-4 mb-4">
+
+<a class="idea-lab-card" href="{{ site.baseurl }}/opinions">
+    <img class="img-fluid" src="{{ site.baseurl }}/assets/images/opinions/opinions-collage.jpg" alt="მონაწილეთა ნაშრომები">
+    <div class="idea-lab-card-footer">
+        <span class="idea-lab-card-title">მონაწილეთა ნაშრომები</span>
         <span class="idea-lab-card-arrow">&#8594;</span>
     </div>
 </a>
