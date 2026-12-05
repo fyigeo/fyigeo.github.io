@@ -22,7 +22,7 @@ post_class: post-template
             <div class="mainheading">
 
                 <!-- Author Box -->
-                {% if page.author %}
+                {% if page.author and page.collection != 'opinions' %}
                 <div class="row post-top-meta">
                     <div class="col-xs-12 col-md-3 col-lg-2 text-center text-md-left mb-4 mb-md-0">
                         {% if author.avatar %}
@@ -32,7 +32,7 @@ post_class: post-template
                         {% endif %}
                     </div>
                     <div class="col-xs-12 col-md-9 col-lg-10 text-center text-md-left">
-                        <a class="link-dark" href="{{ author.web }}">{{ author.display_name }}</a><a target="_blank" href="{{ author.twitter }}" class="btn follow">Subscribe</a>
+                        <a class="link-dark" href="{{ author.web }}">{{ author.display_name }}</a>{% if author.twitter %}<a target="_blank" href="{{ author.twitter }}" class="btn follow">Subscribe</a>{% endif %}
                         <span class="author-description">{{ author.description }}</span>
                     </div>
                 </div>
@@ -40,6 +40,11 @@ post_class: post-template
 
                 <!-- Post Title -->
                 <h1 class="posttitle">{{ page.title }}</h1>
+                {% if page.subtitle %}<p class="post-subtitle">{{ page.subtitle }}</p>{% endif %}
+                {% if page.collection == 'opinions' and page.author %}<p class="opinion-byline">ავტორი: <a class="link-dark" href="{{ author.web }}">{{ author.display_name }}</a></p>{% endif %}
+                {% if page.collection == 'opinions' and page.image %}
+                <img class="opinion-hero img-fluid" src="{{ site.baseurl }}/{{ page.image }}" alt="{{ page.title }}">
+                {% endif %}
 
             </div>
 
@@ -83,6 +88,19 @@ post_class: post-template
                 <!-- End Toc -->
                 {{content}}
             </div>
+
+            {% if page.collection == 'opinions' and page.author %}
+            <!-- Author Box (opinions: shown after the essay) -->
+            <div class="row post-top-meta opinion-author-box">
+                <div class="col-xs-12 col-md-3 col-lg-2 text-center text-md-left mb-3 mb-md-0">
+                    <img class="author-thumb" src="{{site.baseurl}}/{{ author.avatar }}" alt="{{ author.display_name }}">
+                </div>
+                <div class="col-xs-12 col-md-9 col-lg-10 text-center text-md-left">
+                    <a class="link-dark" href="{{ author.web }}">{{ author.display_name }}</a>
+                    <span class="author-description">{{ author.description }}</span>
+                </div>
+            </div>
+            {% endif %}
             
             {% if page.spotify %}
             <div>
@@ -156,6 +174,9 @@ post_class: post-template
             <!-- End Tags -->
 
             <!-- Prev/Next -->
+            {% if page.collection == 'opinions' %}
+            <p class="font-weight-bold mt-4"><a href="{{ site.baseurl }}/opinions">&laquo; ყველა მოსაზრება</a></p>
+            {% else %}
             <div class="row PageNavigation d-flex justify-content-between font-weight-bold">
             {% if page.previous.url %}
             <a class="prev d-block col-md-6" href="{{page.previous.url}}"> &laquo; {{page.previous.title}}</a>
@@ -165,6 +186,7 @@ post_class: post-template
             {% endif %}
             <div class="clearfix"></div>
             </div>
+            {% endif %}
             <!-- End Categories -->
 
         </div>

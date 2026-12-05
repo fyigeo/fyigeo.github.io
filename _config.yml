@@ -26,6 +26,37 @@ authors:
     # twitter: https://twitter.com/wowthemesnet
     # description: "Author of Mediumish, a Bootstrap Medium styled template available for WordPress, HTML, Ghost and Jekyll. You are currently previewing Jekyll template demo."
 
+  natia:
+    name: ნათია ზარიძე
+    display_name: ნათია ზარიძე
+    avatar: 'assets/images/idea-lab-participants/natia-zaridze.jpg'
+    description: "საერთაშორისო უსაფრთხოების მაგისტრანტი; SDET-ის ტესტირების ავტომატიზაციის გუნდის ლიდერი"
+    web: '/idea-lab-participants#p-natia'
+  temo:
+    name: თემო კალანდაძე
+    display_name: თემო კალანდაძე
+    avatar: 'assets/images/idea-lab-participants/temo-kalandadze.jpg'
+    description: "სტუდენტი, თბილისის თავისუფალი უნივერსიტეტი"
+    web: '/idea-lab-participants#p-temo'
+  mariam-m:
+    name: მარიამ მელიქიშვილი
+    display_name: მარიამ მელიქიშვილი
+    avatar: 'assets/images/idea-lab-participants/mariam-melikishvili.jpg'
+    description: "სტუდენტი, American University in Bulgaria"
+    web: '/idea-lab-participants#p-mariam-m'
+  tiko:
+    name: თიკო ჩირგაძე
+    display_name: თიკო ჩირგაძე
+    avatar: 'assets/images/idea-lab-participants/tiko-chirgadze.jpg'
+    description: "კურსდამთავრებული, აკაკი წერეთლის სახელმწიფო უნივერსიტეტი"
+    web: '/idea-lab-participants#p-tiko'
+
+# Opinion essays (მოსაზრებები)
+collections:
+  opinions:
+    output: true
+    permalink: /opinions/:name/
+
 # Plugins
 plugins:
   - jekyll-paginate
@@ -64,4 +95,4 @@ adsense-data-ad-slot: ""
 # Lazy Images ("enabled" or "disabled")
 lazyimages: "disabled"
 
-exclude: [changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock]
+exclude: [changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock, "assets/FYI Essays", "assets/images/FYE - Essays 1"]

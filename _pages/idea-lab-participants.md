@@ -20,10 +20,6 @@ comments: false
 <img class="participants-banner-photo" src="{{ site.baseurl }}/assets/images/idea-lab-participants/gigi-berulava.jpg" alt="გიგი ბერულავა">
 <span>გიგი ბერულავა</span>
 </a>
-<a class="participants-banner-item" href="#p-ani">
-<img class="participants-banner-photo" src="{{ site.baseurl }}/assets/images/idea-lab-participants/ani-bolotashvili.jpeg" alt="ანი ბოლოთაშვილი">
-<span>ანი ბოლოთაშვილი</span>
-</a>
 <a class="participants-banner-item" href="#p-mariam-g">
 <img class="participants-banner-photo" src="{{ site.baseurl }}/assets/images/idea-lab-participants/mariam-gogaladze.jpg" alt="მარიამ გოგალაძე">
 <span>მარიამ გოგალაძე</span>
@@ -44,10 +40,6 @@ comments: false
 <img class="participants-banner-photo" src="{{ site.baseurl }}/assets/images/idea-lab-participants/nini-tkabaladze.jpeg" alt="ნინი ტყაბლაძე">
 <span>ნინი ტყაბლაძე</span>
 </a>
-<a class="participants-banner-item" href="#p-davit">
-<img class="participants-banner-photo" src="{{ site.baseurl }}/assets/images/idea-lab-participants/davit-ghavtadze.jpeg" alt="დავით ღავთაძე">
-<span>დავით ღავთაძე</span>
-</a>
 <a class="participants-banner-item" href="#p-tiko">
 <img class="participants-banner-photo" src="{{ site.baseurl }}/assets/images/idea-lab-participants/tiko-chirgadze.jpg" alt="თიკო ჩირგაძე">
 <span>თიკო ჩირგაძე</span>
@@ -59,6 +51,13 @@ comments: false
 </div>
 
 <p class="participants-intro">„იდეების ლაბორატორია“ „ცოდნისთვის“ მიმართულების პროექტია, რომელიც ქართველ სტუდენტებსა და ახალ კურსდამთავრებულებს ხარისხიანი ანალიტიკური მასალების შექმნის შესაძლებლობას აძლევს. მოკლე საგანმანათლებლო პროგრამის ფარგლებში მონაწილეები იძენენ საჭირო ცოდნასა და პრაქტიკულ უნარებს, მუშაობენ საკუთარ სტატიებზე, ხოლო ჩვენი ვებგვერდი მათ ნამუშევრების გამოქვეყნებისა და ფართო აუდიტორიისთვის გაზიარების შესაძლებლობას სთავაზობს.</p>
+
+<p class="text-center participants-works-cta participants-works-cta-mid">
+<a href="{{ site.baseurl }}/opinions" class="apply-cta" style="background: #0082BA; box-shadow: 0 4px 14px rgba(0, 130, 186, .35);">
+<i class="fas fa-pen-nib"></i>
+<span>გაეცანი მონაწილეთა ნაშრომებს</span>
+</a>
+</p>
 
 #### გაიცანი მონაწილეები
 
@@ -76,25 +75,6 @@ comments: false
 გიგის კვლევითი ინტერესები ძირითადად ჩინეთსა და ინდოეთ-წყნარი ოკეანის რეგიონის უსაფრთხოებას უკავშირდება. განსაკუთრებით აინტერესებს კუნძულების სტრატეგიული მდებარეობა და მათი როლი ჩინეთის შეკავებაში. მისი ინტერესის სფერო ასევე მოიცავს იშვიათ მინერალურ რესურსებსა და მათ გეოპოლიტიკურ მნიშვნელობას.
 
 როგორც საერთაშორისო ურთიერთობების სტუდენტი, გიგი, ასევე დიდი ინტერესით აკვირდება ახლო აღმოსავლეთში მიმდინარე პროცესებს.
-
-</div>
-</div>
-</div>
-
-<div class="participant-card" id="p-ani">
-<img class="participant-photo" src="{{ site.baseurl }}/assets/images/idea-lab-participants/ani-bolotashvili.jpeg" alt="ანი ბოლოთაშვილი">
-<div class="participant-info">
-<span class="participant-name">ანი ბოლოთაშვილი</span>
-<span class="participant-position">სტუდენტი, ილიას სახელმწიფო უნივერსიტეტი</span>
-<div class="participant-bio" markdown="1">
-
-ანი ბოლოთაშვილი ილიას სახელმწიფო უნივერსიტეტის პოლიტიკური მეცნიერების საბაკალავრო პროგრამის სტუდენტია. იგი აქტიურად მონაწილეობს დიპლომატიის, საერთაშორისო ურთიერთობების, ახალგაზრდული ლიდერობისა და სამოქალაქო აქტივიზმის მიმართულებით განხორციელებულ ეროვნულ და საერთაშორისო პროგრამებში.
-
-ანის მონაწილეობა აქვს მიღებული გაეროს მოდელირების (Model United Nations) ღონისძიებებში, საერთაშორისო და რეგიონულ საზაფხულო და ზამთრის სკოლებში, დისკუსიებსა და პოლიტიკურ საკითხებზე ორიენტირებულ საგანმანათლებლო ინიციატივებში. იგი ასევე JEF Georgia-ს აქტიური წევრია, სადაც საერთაშორისო ურთიერთობების, ევროპული და რეგიონული ინტეგრაციის საკითხებზე მუშაობს. Georgian Youth Congress-ში კი საგარეო საქმეთა კომიტეტის თავმჯდომარისა და ომბუდსმენის პოზიციებზე გუნდს ხელმძღვანელობდა.
-
-ანის აქვს სამუშაო და მოხალისეობრივი გამოცდილებაც, მათ შორის ფონდების მოძიების მიმართულებით SOS Children's Villages-ში, ასევე სარედაქციო სფეროში.
-
-მისი ინტერესები მოიცავს გეოპოლიტიკას, შავი ზღვისა და ევრაზიის რეგიონულ უსაფრთხოებას, ევროკავშირის გაფართოებისა და ინტეგრაციის პროცესებს, ნატო-საქართველოს ურთიერთობებს, საერთაშორისო უსაფრთხოებას, კონფლიქტებსა და რეგიონულ პროცესებზე დიდი ძალების გავლენას.
 
 </div>
 </div>
@@ -133,6 +113,9 @@ comments: false
 ნათიას განსაკუთრებით აინტერესებს ტექნოლოგიების სხვა სფეროებთან კვეთა. ამის ერთ-ერთი გამორჩეული მაგალითია NASA Space Apps Challenge Vilnius 2023, რომელშიც მისმა გუნდმა გაიმარჯვა და NASA-ში ვიზიტის შესაძლებლობა მოიპოვა.
 
 </div>
+<div class="participant-essay">
+<a href="{{ site.baseurl }}/opinions/natia-zaridze-japan-intelligence/"><i class="fas fa-pen-nib"></i> წაიკითხე ესე: „ჯაშუშების სამოთხის“ დასასრულისკენ</a>
+</div>
 </div>
 </div>
 
@@ -149,6 +132,9 @@ comments: false
 
 ამჟამად თემოს ძირითადი ინტერესები ახლო აღმოსავლეთსა და საერთაშორისო უსაფრთხოებაზეა კონცენტრირებული. იგი ასევე მიიჩნევს, რომ კულტურის კვლევა გეოპოლიტიკის განუყოფელი ნაწილია, რადგან ახლო აღმოსავლეთისა და გლობალური უსაფრთხოების გამოწვევების სრულფასოვნად გააზრება შეუძლებელია იმ კულტურული კოდების გათვალისწინების გარეშე, რომლებიც ხშირად, თუმცა არა ყოველთვის, ადამიანთა გადაწყვეტილებებს განსაზღვრავს.
 
+</div>
+<div class="participant-essay">
+<a href="{{ site.baseurl }}/opinions/temo-kalandadze-spain-china/"><i class="fas fa-pen-nib"></i> წაიკითხე ესე: ევროპის ერთიანობის გამოცდა</a>
 </div>
 </div>
 </div>
@@ -168,6 +154,9 @@ comments: false
 
 მარიამი იმედოვნებს, რომ მომავალშიც შეძლებს ასეთი ინტერდისციპლინური გზით მუშაობას და პოლიტიკური ფსიქოლოგიის სფეროში ცნობიერების ამაღლებითა თუ უმცირესობათა ჯგუფების დახმარებით მრავალფეროვნებისა და პოზიტიური ცვლილებების შეტანას.
 
+</div>
+<div class="participant-essay">
+<a href="{{ site.baseurl }}/opinions/mariam-melikishvili-pax-silica/"><i class="fas fa-pen-nib"></i> წაიკითხე ესე: Pax Silica – მშვიდობა ვისთვის?</a>
 </div>
 </div>
 </div>
@@ -189,21 +178,6 @@ comments: false
 </div>
 </div>
 
-<div class="participant-card" id="p-davit">
-<img class="participant-photo" src="{{ site.baseurl }}/assets/images/idea-lab-participants/davit-ghavtadze.jpeg" alt="დავით ღავთაძე">
-<div class="participant-info">
-<span class="participant-name">დავით ღავთაძე</span>
-<span class="participant-position">კურსდამთავრებული, კავკასიის უნივერსიტეტი</span>
-<div class="participant-bio" markdown="1">
-
-დავით ღავთაძემ კავკასიის უნივერსიტეტის საერთაშორისო ურთიერთობების საბაკალავრო პროგრამა დაასრულა. სწავლის პერიოდში იგი განსაკუთრებით დაინტერესდა ჩრდილო-აღმოსავლეთ აზიის გეოპოლიტიკით.
-
-რეგიონის ფარგლებში დავითის მთავარი კვლევითი ინტერესია ჩინეთის საგარეო პოლიტიკა და მისი გავლენა იმ ქვეყნებზე, რომლებიც, ამავდროულად, აშშ-სთან პოზიტიური ურთიერთობების შენარჩუნებას ცდილობენ. აღნიშნული საკითხების შესახებ ცოდნის გასაღრმავებლად იგი ესწრება თემატურ კონფერენციებს და აქტიურად მონაწილეობს დისკუსიებში.
-
-</div>
-</div>
-</div>
-
 <div class="participant-card" id="p-tiko">
 <img class="participant-photo" src="{{ site.baseurl }}/assets/images/idea-lab-participants/tiko-chirgadze.jpg" alt="თიკო ჩირგაძე">
 <div class="participant-info">
@@ -219,6 +193,9 @@ comments: false
 
 მისი გეოპოლიტიკური ინტერესები მოიცავს გლობალური უსაფრთხოების არქიტექტურას, ფემინისტურ საგარეო პოლიტიკას, სამშვიდობო პროცესებს, ევროინტეგრაციასა და მრავალპოლარული მსოფლიო წესრიგის ტრანსფორმაციას.
 
+</div>
+<div class="participant-essay">
+<a href="{{ site.baseurl }}/opinions/tiko-chirgadze-anaklia/"><i class="fas fa-pen-nib"></i> წაიკითხე ესე: ანაკლიის გაჭიანურებული პროექტი</a>
 </div>
 </div>
 </div>
@@ -261,6 +238,13 @@ comments: false
 </div>
 
 </div>
+
+<p class="text-center participants-works-cta">
+<a href="{{ site.baseurl }}/opinions" class="apply-cta" style="background: #0082BA; box-shadow: 0 4px 14px rgba(0, 130, 186, .35);">
+<i class="fas fa-pen-nib"></i>
+<span>გაეცანი მონაწილეთა ნაშრომებს</span>
+</a>
+</p>
 
 </div>
 </div>
